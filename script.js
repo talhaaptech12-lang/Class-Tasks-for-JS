@@ -88,3 +88,21 @@
 //     total += numbers[i]
 // }
 // console.log(total)
+
+
+// Question No. 8 - string  & For Loop
+
+var str = "javascript";
+//  console.log(str)
+for(let i = 0; i < str.length; i++){
+    console.log(str[i])
+}
+
+var count =0;
+for(let i= 0; i < str.length; i++){
+    if(str[i] === "a" || str[i] === 'e' || str[i] === "i" || str[i] === "o" || str[i] === "u"){
+        count++
+    }
+    
+}
+console.log(count)
