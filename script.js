@@ -92,17 +92,37 @@
 
 // Question No. 8 - string  & For Loop
 
-var str = "javascript";
+// var str = "javascript";
 //  console.log(str)
-for(let i = 0; i < str.length; i++){
-    console.log(str[i])
-}
+// for(let i = 0; i < str.length; i++){
+//     console.log(str[i])
+// }
 
-var count =0;
-for(let i= 0; i < str.length; i++){
-    if(str[i] === "a" || str[i] === 'e' || str[i] === "i" || str[i] === "o" || str[i] === "u"){
-        count++
-    }
+// var count =0;
+// for(let i= 0; i < str.length; i++){
+//     if(str[i] === "a" || str[i] === 'e' || str[i] === "i" || str[i] === "o" || str[i] === "u"){
+//         count++
+//     }
     
-}
-console.log(count)
+// }
+// console.log(count)
+
+// Question No. 9 - Array and Logic Building
+
+// var num = [12,45,23,34,2,56,1];
+// var largestNum = num[0]
+// for(let i = 0; i < num.length; i++){
+//     if(num[i] > largestNum){
+//         largestNum = num[i]
+//     }
+// }
+// console.log(largestNum)
+
+
+// var smallestNum = num[0]
+// for(let i = 0; i < num.length; i++){
+//     if(num[i] < smallestNum){
+//         smallestNum = num[i]
+//     }
+// }
+// console.log(smallestNum)
